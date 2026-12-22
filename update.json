@@ -1,6 +1,6 @@
 {
- "versionCode": 12,
- "versionName": "5.2",
+ "versionCode": 13,
+ "versionName": "5.2.1",
  "apk": "https://raw.githubusercontent.com/azoz158/smsledger-updates/main/SmsLedger.apk",
- "notes": "Your subscriptions are now found from your SMS automatically (ElevenLabs included), and you can load a plan by pasting a plan code."
+ "notes": "Arabic names in your plan now show properly."
 }
