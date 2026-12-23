@@ -1,6 +1,6 @@
 {
- "versionCode": 13,
- "versionName": "5.2.1",
+ "versionCode": 14,
+ "versionName": "5.3",
  "apk": "https://raw.githubusercontent.com/azoz158/smsledger-updates/main/SmsLedger.apk",
- "notes": "Arabic names in your plan now show properly."
+ "notes": "New Debt group: your loan and credit cards together. Copy a plan code and open the app to load it."
 }
