@@ -1,6 +1,6 @@
 {
- "versionCode": 14,
- "versionName": "5.3",
+ "versionCode": 15,
+ "versionName": "5.4",
  "apk": "https://raw.githubusercontent.com/azoz158/smsledger-updates/main/SmsLedger.apk",
- "notes": "New Debt group: your loan and credit cards together. Copy a plan code and open the app to load it."
+ "notes": "Bolder progress on every plan line: big bars and PAID / TO PAY / OVER labels."
 }
