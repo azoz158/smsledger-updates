@@ -1,6 +1,6 @@
 {
- "versionCode": 15,
- "versionName": "5.4",
+ "versionCode": 16,
+ "versionName": "5.5",
  "apk": "https://raw.githubusercontent.com/azoz158/smsledger-updates/main/SmsLedger.apk",
- "notes": "Bolder progress on every plan line: big bars and PAID / TO PAY / OVER labels."
+ "notes": "Your coach is now on Today and Plan, cheering every bill you pay."
 }
