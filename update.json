@@ -1,6 +1,6 @@
 {
- "versionCode": 18,
- "versionName": "5.7",
+ "versionCode": 19,
+ "versionName": "5.8",
  "apk": "https://raw.githubusercontent.com/azoz158/smsledger-updates/main/SmsLedger.apk",
- "notes": "Payments outside your plan are now labelled for you, with new labels for fines and travel. You only tap one if the label is wrong."
+ "notes": "Things you ordered but haven't paid yet are removed by themselves when the payment arrives."
 }
