@@ -1,6 +1,6 @@
 {
- "versionCode": 16,
- "versionName": "5.5",
+ "versionCode": 17,
+ "versionName": "5.6",
  "apk": "https://raw.githubusercontent.com/azoz158/smsledger-updates/main/SmsLedger.apk",
- "notes": "Your coach is now on Today and Plan, cheering every bill you pay."
+ "notes": "Safe to spend today, from your own money only. Your total until salary and how the number is worked out. Payments outside your plan are flagged so you can say what they were. Card money and savings are never counted as yours to spend. Subscriptions that failed are listed."
 }
