@@ -1,6 +1,6 @@
 {
- "versionCode": 17,
- "versionName": "5.6",
+ "versionCode": 18,
+ "versionName": "5.7",
  "apk": "https://raw.githubusercontent.com/azoz158/smsledger-updates/main/SmsLedger.apk",
- "notes": "Safe to spend today, from your own money only. Your total until salary and how the number is worked out. Payments outside your plan are flagged so you can say what they were. Card money and savings are never counted as yours to spend. Subscriptions that failed are listed."
+ "notes": "Payments outside your plan are now labelled for you, with new labels for fines and travel. You only tap one if the label is wrong."
 }
