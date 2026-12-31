@@ -1,6 +1,6 @@
 {
- "versionCode": 22,
- "versionName": "6.1",
+ "versionCode": 23,
+ "versionName": "6.2",
  "apk": "https://raw.githubusercontent.com/azoz158/smsledger-updates/main/SmsLedger.apk",
- "notes": "Free money now runs from Sunday 6 am to Sunday 6 am. Groceries, fuel and other essentials are set aside on their own lines. Also new: what's left over, where every riyal went, and your goals."
+ "notes": "Groceries, fuel, cleaning and everything else you live on are now part of your free money. Tap a line to raise or lower it. Bills and subscriptions stay outside. Small shop refunds are now counted."
 }
